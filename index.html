@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subbulakshmi Boopalan - Full Stack & AI Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Poppins', sans-serif; overflow-x: hidden; }
+
+        /* Typing Animation */
+        .typing {
+            overflow: hidden;
+            border-right: 3px solid #fbbf24;
+            white-space: nowrap;
+            animation: typing 4s steps(50, end), blink .8s step-end infinite;
+            width: 0;
+            display: inline-block;
+        }
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+        }
+        @keyframes blink {
+            from, to { border-color: transparent }
+            50% { border-color: #fbbf24; }
+        }
+
+        /* Button Hover Effects */
+        .btn-custom {
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-custom:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+        .btn-hire { background: #fff; color: #6b46c1; }
+        .btn-projects { background: transparent; border: 2px solid #fff; color: #fff; }
+
+        /* Flip Card Animation */
+        .flip-card {
+            background-color: transparent;
+            perspective: 1000px;
+            height: 420px;
+        }
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            transform-style: preserve-3d;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        .flip-card:hover .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        .flip-card-back {
+            background: linear-gradient(135deg, #6b46c1, #9f7aea);
+            color: white;
+            transform: rotateY(180deg);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+
+        /* Skills Circle */
+        .circle-container {
+            position: relative;
+            width: 320px;
+            height: 320px;
+            margin: 0 auto;
+        }
+        .skill-item {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 60px;
+            height: 60px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+        }
+        .skill-item:hover {
+            transform: scale(1.4) !important;
+            z-index: 10;
+        }
+        .skill-item img {
+            filter: grayscale(100%);
+            transition: all 0.4s;
+        }
+        .skill-item:hover img {
+            filter: grayscale(0%);
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center bg-gradient-to-br from-purple-700 via-pink-600 to-indigo-800 text-white">
+        <div class="text-center px-6">
+            <h1 class="text-5xl md:text-7xl font-bold mb-4">Subbulakshmi Boopalan</h1>
+            <p class="text-2xl md:text-4xl mb-6 font-medium">Full Stack Web Developer & AI Developer</p>
+            <p class="typing text-xl md:text-2xl max-w-4xl mx-auto font-light">
+                Building scalable, modern web applications with clean code and pixel-perfect design
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="mailto:subbulakshmi@example.com" class="btn-custom btn-hire px-8 py-4 rounded-full text-lg font-bold">Hire Me</a>
+                <a href="#projects" class="btn-custom btn-projects px-8 py-4 rounded-full text-lg font-bold">View Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Intro / About Preview -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=500&h=600&fit=crop&crop=face" 
+                     alt="Subbulakshmi Boopalan" class="rounded-2xl shadow-2xl w-full">
+            </div>
+            <div>
+                <h2 class="text-4xl font-bold text-purple-700 mb-6">Hello, I'm Subbulakshmi</h2>
+                <p class="text-lg text-gray-700 mb-4 leading-relaxed">
+                    Passionate Full Stack Developer skilled in React, Node.js, Python, and modern AI frameworks. I transform ideas into powerful, user-centric digital experiences.
+                </p>
+                <p class="text-lg text-gray-700 mb-4 leading-relaxed">
+                    Expert in building responsive web applications and integrating machine learning models to create intelligent, data-driven solutions that solve real-world problems.
+                </p>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    I believe in writing clean, maintainable code and crafting pixel-perfect designs that delight users while delivering outstanding performance.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 text-purple-700">Featured Projects</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Project 1 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" alt="E-Commerce" class="w-full h-56 object-cover">
+                            <div class="p-6">
+                                <h3 class="text-2xl font-bold mb-3">Smart E-Commerce Platform</h3>
+                                <p class="text-gray-600">AI-powered product recommendation system with real-time analytics dashboard</p>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3 class="text-3xl font-bold mb-4">Smart E-Commerce</h3>
+                            <p class="mb-6 text-center px-4">Built with React, Node.js, MongoDB & TensorFlow recommendation engine</p>
+                            <div class="space-x-4">
+                                <a href="#" class="bg-white text-purple-700 px-6 py-3 rounded-full font-bold hover-effect inline-block">View Site</a>
+                                <a href="#" class="border-2 border-white px-6 py-3 rounded-full font-bold hover-effect inline-block">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white">
+                            <img src="https://images.unsplash.com/photo-1558655146-9f40138ed1cb?w=600" alt="AI Dashboard" class="w-full h-56 object-cover">
+                            <div class="p-6">
+                                <h3 class="text-2xl font-bold mb-3">AI Analytics Dashboard</h3>
+                                <p class="text-gray-600">Real-time data visualization with predictive insights using machine learning</p>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3 class="text-3xl font-bold mb-4">AI Analytics Pro</h3>
+                            <p class="mb-6 text-center px-4">React + Python FastAPI + PostgreSQL + Scikit-learn</p>
+                            <div class="space-x-4">
+                                <a href="#" class="bg-white text-purple-700 px-6 py-3 rounded-full font-bold hover-effect inline-block">View Site</a>
+                                <a href="#" class="border-2 border-white px-6 py-3 rounded-full font-bold hover-effect inline-block">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-white">
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="SaaS App" class="w-full h-56 object-cover">
+                            <div class="p-6">
+                                <h3 class="text-2xl font-bold mb-3">TaskFlow SaaS</h3>
+                                <p class="text-gray-600">Collaborative project management tool with AI-powered task prioritization</p>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3 class="text-3xl font-bold mb-4">TaskFlow AI</h3>
+                            <p class="mb-6 text-center px-4">Next.js + Prisma + OpenAI API + Real-time Sync</p>
+                            <div class="space-x-4">
+                                <a href="#" class="bg-white text-purple-700 px-6 py-3 rounded-full font-bold hover-effect inline-block">View Site</a>
+                                <a href="#" class="border-2 border-white px-6 py-3 rounded-full font-bold hover-effect inline-block">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 text-purple-700">Technical Skills</h2>
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- Frontend -->
+                <div class="text-center">
+                    <h3 class="text-2xl font-bold mb-8 text-purple-600">Frontend</h3>
+                    <div class="circle-container" id="frontend-circle"></div>
+                </div>
+                <!-- Backend -->
+                <div class="text-center">
+                    <h3 class="text-2xl font-bold mb-8 text-purple-600">Backend</h3>
+                    <div class="circle-container" id="backend-circle"></div>
+                </div>
+                <!-- Database & AI -->
+                <div class="text-center">
+                    <h3 class="text-2xl font-bold mb-8 text-purple-600">Database & AI</h3>
+                    <div class="circle-container" id="ai-circle"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-purple-900 to-indigo-900 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center gap-8 text-3xl mb-8">
+                <a href="#" class="hover:text-pink-300 transition"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="hover:text-pink-300 transition"><i class="fab fa-github"></i></a>
+                <a href="#" class="hover:text-pink-300 transition"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="hover:text-pink-300 transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-pink-300 transition"><i class="fab fa-medium"></i></a>
+            </div>
+            <div class="space-y-2 text-lg">
+                <p><i class="fas fa-envelope mr-2"></i> subbulakshmi@example.com</p>
+                <p><i class="fas fa-phone mr-2"></i> +91 98765 43210</p>
+                <p><i class="fas fa-map-marker-alt mr-2"></i> Coimbatore, Tamil Nadu, India</p>
+            </div>
+            <hr class="my-8 border-purple-700">
+            <p class="text-sm">&copy; 2025 Subbulakshmi Boopalan. Crafted with <i class="fas fa-heart text-pink-400"></i> and lots of code.</p>
+            <p class="text-xs mt-2">
+                <a href="#" class="hover:text-pink-300">Privacy Policy</a> • 
+                <a href="#" class="hover:text-pink-300">Terms of Service</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Dynamic Circle Skills
+        function createSkillCircle(containerId, skills, radius = 110) {
+            const container = document.getElementById(containerId);
+            const total = skills.length;
+            skills.forEach((skill, i) => {
+                const angle = (i * 360 / total) * Math.PI / 180;
+                const x = radius * Math.cos(angle);
+                const y = radius * Math.sin(angle);
+
+                const div = document.createElement('div');
+                div.className = 'skill-item';
+                div.style.transform = `translate(calc(-50% + ${x}px), calc(-50% + ${y}px))`;
+                div.innerHTML = `<img src="${skill.icon}" alt="${skill.name}" class="w-full h-full object-contain">`;
+                div.title = skill.name;
+                div.onclick = () => alert(skill.name);
+                container.appendChild(div);
+            });
+        }
+
+        // Skills Data
+        const frontendSkills = [
+            { name: "HTML5", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" },
+            { name: "CSS3", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
+            { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
+            { name: "React", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
+            { name: "Tailwind", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" },
+            { name: "Bootstrap", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" }
+        ];
+
+        const backendSkills = [
+            { name: "Node.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" },
+            { name: "Express", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" },
+            { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
+            { name: "Django", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" },
+            { name: "FastAPI", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" }
+        ];
+
+        const aiSkills = [
+            { name: "MongoDB", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" },
+            { name: "PostgreSQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" },
+            { name: "TensorFlow", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" },
+            { name: "PyTorch", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" },
+            { name: "OpenAI", icon: "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg" }
+        ];
+
+        // Initialize circles
+        createSkillCircle('frontend-circle', frontendSkills);
+        createSkillCircle('backend-circle', backendSkills);
+        createSkillCircle('ai-circle', aiSkills);
+    </script>
+</body>
+</html>
